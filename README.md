@@ -20,8 +20,7 @@ Unlike traditional (Naive) RAG systems that retrieve a fixed number of text chun
 
 * **`index.html`**: Frontend user interface, client-side PDF parsing and hierarchical chunking engine (`PDF.js`), Markdown renderer (`marked.js`), and the ReAct agent execution loop.
 * **`worker.js`**: Serverless proxy deployed on **Cloudflare Workers** to securely inject the `GEMINI_API_KEY` from environment secrets and handle CORS requests.
-* **`ARAG_Implementation.ipynb`**: Reference Python implementation in Google Colab utilizing `SentenceTransformers` (`all-MiniLM-L6-v2`) for dense vector embeddings and benchmark evaluation.
-* 
+* **`ARAG_Implementation.ipynb`**: Reference Python implementation in Google Colab utilizing `SentenceTransformers` (`all-MiniLM-L6-v2`) for dense vector embeddings and benchmark evaluation. 
 ---
 
 ## 🚀 Quick Setup
@@ -33,9 +32,5 @@ Unlike traditional (Naive) RAG systems that retrieve a fixed number of text chun
    * Update `WORKER_URL` in `index.html` with your Cloudflare Worker endpoint.
    * Upload `index.html` to a public Hugging Face Static Space.
 
----
 
-## 🎓 Academic Information
 
-* **Author / Presenter:** Niayesh Amjadian
-* **Supervisor:** Dr. Zaghari
